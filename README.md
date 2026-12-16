@@ -5,7 +5,7 @@ datasets of intensive care unit (ICU) monitor alarms.
 
 > **Status: release v0.0.1 (15 October 2026), the MIMIC-III reference set.** 31 ICU stays
 > at 1 Hz with derived alarm-limit context, a data card and checksums. The data standard
-> with its validator (v0.1) is planned within three months of the project start. Nothing
+> with its validator (v0.1) is planned for 2027. Nothing
 > here is a medical device, and nothing here has been clinically validated.
 
 ## Why this exists
